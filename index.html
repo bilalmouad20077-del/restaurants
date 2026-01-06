@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlasRestau - Authentic Cuisine</title>
+    <link rel="stylesheet" href="style.css">
+
+    
+</head>
+<body>
+   <header class="navbar">
+  <div class="container">
+    <div class="logo">Blas<span>Restau</span></div>
+
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#reserve" class="btn-reserve">Reserve</a>
+    </nav>
+  </div>
+</header>
+
+
+    
+    <section id="home" class="hero">
+        <img src="image/restau.webp" alt="Restaurant interior" class="active">
+        <img src="image/courtesy__madrina.webp" alt="Delicious dishes">
+        <img src="image/Cozy dining.webp" alt="Cozy dining">
+        <div class="overlay">
+            <h1>Welcome to BlasRestau</h1>
+            <p>Indulge in fresh, locally sourced flavors crafted with passion.</p>
+        </div>
+    </section>
+    <section id="about" class="about-section">
+
+  <div class="about-container">
+
+    <!-- Image gauche -->
+    <div class="about-image">
+      <img src="image/Barbieri_-_ViaSophia25668.jpg" alt="Our Restaurant">
+    </div>
+
+    <!-- Texte droite -->
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>
+        Welcome to <strong>BlasRestau</strong>, where authentic cuisine meets a warm and
+        elegant atmosphere. Our restaurant is built on a passion for fresh ingredients,
+        traditional recipes, and unforgettable flavors.
+      </p>
+      <p>
+        Every dish is carefully prepared by our experienced chefs using locally sourced
+        products to ensure quality, taste, and freshness. Whether you are dining with family,
+        friends, or colleagues, BlasRestau offers a cozy place to enjoy memorable meals.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+    
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="image/grilled-salmon-3.jpg" alt="Grilled Salmon">
+                <h3>Grilled Salmon</h3>
+                <p>Fresh Atlantic salmon with herbs and lemon glaze. $18.99</p>
+                <button onclick="openModal('Grilled Salmon', 'dish1.jpg', 'Fresh Atlantic salmon with herbs and lemon glaze. $18.99')">View Details</button>
+            </div>
+             <div class="menu-item">
+                <img src="image/pizza.jpg" alt="Grilled Salmon">
+                <h3>PIZZA</h3>
+                <p>Fresh Atlantic salmon with herbs and lemon glaze. $18.99</p>
+                <button onclick="openModal('Grilled Salmon', 'dish1.jpg', 'Fresh Atlantic salmon with herbs and lemon glaze. $18.99')">View Details</button>
+            </div>
+            <div class="menu-item">
+                <img src="image/PastaPrimavera_9.jpg" alt="Pasta Primavera">
+                <h3>Pasta Primavera</h3>
+                <p>Seasonal vegetables tossed in a light olive oil sauce. $14.99</p>
+                <button onclick="openModal('Pasta Primavera', 'dish2.jpg', 'Seasonal vegetables tossed in a light olive oil sauce. $14.99')">View Details</button>
+            </div>
+            <div class="menu-item">
+                <img src="image/lava-cake-1-500x500.webp" alt="Chocolate Lava Cake">
+                <h3>Chocolate Lava Cake</h3>
+                <p>Decadent chocolate with a molten center, served warm. $8.99</p>
+                <button onclick="openModal('Chocolate Lava Cake', 'dish3.jpg', 'Decadent chocolate with a molten center, served warm. $8.99')">View Details</button>
+            </div>
+             <div class="menu-item">
+                <img src="image/burger-classic-cheese-rezept_1280x1280.avif" alt="Chocolate Lava Cake">
+                <h3>BURGER</h3>
+                <p>Decadent chocolate with a molten center, served warm. $8.99</p>
+                <button onclick="openModal('Chocolate Lava Cake', 'dish3.jpg', 'Decadent chocolate with a molten center, served warm. $8.99')">View Details</button>
+            </div>
+        </div>
+    </section>
+    
+     <section id="menu">
+        <h2>CUISINE MAROCAIN</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="image/couscous.jpg" alt="Grilled Salmon">
+                <h3>COUSCOUS</h3>
+                <p>Fresh Atlantic salmon with herbs and lemon glaze. $18.99</p>
+                <button onclick="openModal('Grilled Salmon', 'dish1.jpg', 'Fresh Atlantic salmon with herbs and lemon glaze. $18.99')">View Details</button>
+            </div>
+             <div class="menu-item">
+                <img src="image/TAJINE.jpg" alt="Grilled Salmon">
+                <h3>TAJINE</h3>
+                <p>Fresh Atlantic salmon with herbs and lemon glaze. $18.99</p>
+                <button onclick="openModal('Grilled Salmon', 'dish1.jpg', 'Fresh Atlantic salmon with herbs and lemon glaze. $18.99')">View Details</button>
+            </div>
+            <div class="menu-item">
+                <img src="image/CHBAKIA.jpg" alt="Pasta Primavera">
+                <h3>CHEBAKIA</h3>
+                <p>Seasonal vegetables tossed in a light olive oil sauce. $14.99</p>
+                <button onclick="openModal('Pasta Primavera', 'dish2.jpg', 'Seasonal vegetables tossed in a light olive oil sauce. $14.99')">View Details</button>
+            </div>
+            <div class="menu-item">
+                <img src="image/BAR9O9.jpg" alt="Chocolate Lava Cake">
+                <h3>TAJINE DE BARKOUK</h3>
+                <p>Decadent chocolate with a molten center, served warm. $8.99</p>
+                <button onclick="openModal('Chocolate Lava Cake', 'dish3.jpg', 'Decadent chocolate with a molten center, served warm. $8.99')">View Details</button>
+            </div>
+             <div class="menu-item">
+                <img src="image/djaaaj.webp" alt="Chocolate Lava Cake">
+                <h3>TAJINE DE DJAJ MHAMER</h3>
+                <p>Decadent chocolate with a molten center, served warm. $8.99</p>
+                <button onclick="openModal('Chocolate Lava Cake', 'dish3.jpg', 'Decadent chocolate with a molten center, served warm. $8.99')">View Details</button>
+            </div>
+        </div>
+    </section>
+    
+    <section id="testimonials">
+        <h2>What Our Guests Say</h2>
+        <div class="testimonials">
+            <div class="testimonial">
+                <img src="image/homme.avif" alt="Guest 1">
+                <p>"Amazing food and service! Highly recommend."</p>
+                <cite>- John Doe</cite>
+            </div>
+            <div class="testimonial">
+                <img src="image/homme2.webp" alt="Guest 2">
+                <p>"The best restaurant in town. Cozy and delicious."</p>
+                <cite>- Jane Smith</cite>
+            </div>
+        </div>
+    </section>
+    
+    <section id="reserve" class="reserve">
+        <h2>Reserve a Table or Contact Us</h2>
+        <form id="reservationForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+            <select id="partySize" required>
+                <option value="">Party Size</option>
+                <option value="2">2</option>
+                <option value="4">4</option>
+                <option value="6">6+</option>
+            </select>
+            <input type="date" id="date" required>
+            <textarea id="message" placeholder="Special Requests" rows="4"></textarea>
+            <button type="submit">Reserve Now</button>
+        </form>
+        <p style="text-align: center; margin-top: 20px;">Address: 123 Main St, City, State 12345 | Phone: (123) 456-7890 | Email: info@blasrestau.com</p>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 BlasRestau. All rights reserved.</p>
+        <div class="social">
+            <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img id="modalImg" src="" alt="">
+            <h3 id="modalTitle"></h3>
+            <p id="modalDesc"></p>
+        </div>
+    </div>
+<script src="script.js"></script>
+
+
+</body>
+</html>
